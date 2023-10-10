@@ -1,0 +1,50 @@
+Steps to run a post-login accessibility scan on digital service with SingPass login.
+
+## About Custom Flow
+1. Allow users to record and replay mouse clicks and keyboard input. On replay, accessibility scan is triggered on each page and action
+1. Supports logins (e.g. waits for user to complete a SingPass login)
+1. Support for sites with Single Page Architecture (e.g. website loads dynamic content, or page URL does not change)
+
+## Tips before you begin
+1. Identify the URL that contains a link / button that trigger a login page
+1. Test the flow with regular browser
+1. Get ready credentials (e.g. SingPass QR or username/password).  Multiple accounts for actions that are restricted to one submission.
+1. Prepare documents that need to be uploaded
+
+## Steps to run
+
+1. ### Choose Custom Flow
+- Launch Purple HATS Desktop and enter the starting page URL to scan.
+- Select "Advanced scan options" and choose "Custom flow" scan type.
+- You may customise other options such as to include / exclude screenshots in the report, etc.
+- Click Scan button.
+
+2. ### Start Custom Flow Recording
+- Read the instructions on the screen.
+- You may include file attachments in the designated folder by clicking "in this folder" link.  
+- Click Start Recording buttoin.
+
+3. ### Record Custom Flow Steps
+- In a few moments a new browser will open automatically.
+- Navigate your site as though you are a user.
+- Notice how the elements are highlighted in red as your hover over them.
+- You may use left-click, right-click and keyboard inputs to record your steps.
+- If you are using a SingPass authentication, scan your QR code or enter your username and password at the SingPass login page.
+
+4. ### Close Browser When Done
+- Close the web browser when you are done all necessary steps in your flow.
+- In a few moments, the indicator in Purple HATS Desktop app will update to "Done" status.
+- A Start Replaying button will then appear and wait for you to replay the custom flow.
+
+5. ### Start Replaying Steps
+- Prepare to re-login to your digital service.
+- When ready, click Start Replaying button.
+- A new browser will open and start to replay the click and keyboard actions you have recorded.
+- At the same time, Purple HATS will conduct an accessibility scan of each page.
+- If you are using a SingPass authentication, scan your QR code or enter your username and password at the SingPass login page.
+- In a few moments, the indicator in Purple HATS Desktop app will update to "Done" status.
+
+6. ### Enter a Custom Flow Label
+- Enter a meaningful text to help you identify the flow you have recorded.
+- Click Generate Report when you are ready.
+- View the Purple HATS Report.
