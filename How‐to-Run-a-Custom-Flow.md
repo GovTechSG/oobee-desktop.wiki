@@ -19,15 +19,14 @@ Steps to run a post-login accessibility scan on digital service with SingPass lo
 - You may customise other options such as to include / exclude screenshots in the report, etc.
 - Click Scan button.
 
-![Animated Gif of Step 1 Choose Custom Flow](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/0720c58a-235b-46dc-91e5-3f3c62012c40)
-
+![Animated Gif for Step 1 Choose Custom Flow](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/8bab9a31-fa0a-4bea-8e52-19ffe95a6379)
 
 ### 2. Start Custom Flow Recording
 - Read the instructions on the screen.
 - You may include file attachments in the designated folder by clicking "in this folder" link.  
 - Click Start Recording button.
 
-![Animated Gif of Step 2 Start Recording](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/58be02d0-0e6b-405d-99eb-4cd3e1cef8b8)
+![Animated Gif for Step 2 Start Recording](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/1b8241b4-4b73-47eb-912a-32160cb58181)
 
 ### 3. Record Custom Flow Steps
 - In a few moments a new browser will open automatically.
@@ -36,11 +35,14 @@ Steps to run a post-login accessibility scan on digital service with SingPass lo
 - You may use left-click, right-click and keyboard inputs to record your steps.
 - If you are using a SingPass authentication, scan your QR code or enter your username and password at the SingPass login page.
 
+![Animated Gif for Step 3 Record Steps](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/816db5d5-73b6-4c40-94d8-cd8ac7b88718)
 
-### 4. Close Browser When Done
+### 4. Close Browser When Done Recording
 - Close the web browser when you are done all necessary steps in your flow.
 - In a few moments, the indicator in Purple HATS Desktop app will update to "Done" status.
 - A Start Replaying button will then appear and wait for you to replay the custom flow.
+
+![Animated Gif for Step 4 Close Browser](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/4e89d677-db88-47ce-a18c-924184cfe1be)
 
 ### 5. Start Replaying Steps
 - Prepare to re-login to your digital service.
@@ -50,7 +52,12 @@ Steps to run a post-login accessibility scan on digital service with SingPass lo
 - If you are using a SingPass authentication, scan your QR code or enter your username and password at the SingPass login page.
 - In a few moments, the indicator in Purple HATS Desktop app will update to "Done" status.
 
+![Animated Gif for Step 5 Click Replay And Complete Replay](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/2499d237-4354-4f5c-a157-b569969a1962)
+
+
 ### 6. Enter a Custom Flow Label
 - Enter a meaningful text to help you identify the flow you have recorded.
 - Click Generate Report when you are ready.
 - View the Purple HATS Report.
+
+![Animated Gif for Step 6 Add Custom Flow Label](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/710be416-8eec-4471-a503-bd5e14935a7f)
