@@ -1,9 +1,9 @@
-Steps to run a post-login accessibility scan on digital service with SingPass login.
+We will be going through steps to run a post-login accessibility scan on digital service with SingPass login.
 
 ## About Custom Flow
-1. Allow users to record and replay mouse clicks and keyboard input. On replay, accessibility scan is triggered on each page and action
-1. Supports logins (e.g. waits for user to complete a SingPass login)
-1. Support for sites with Single Page Architecture (e.g. website loads dynamic content, or page URL does not change)
+1. It allow users to record and replay mouse clicks and keyboard input. On replay, accessibility scan is triggered on each page and action
+1. It multiple forms of logins, including username & password, and QR code login (e.g. waits for user to complete a SingPass login)
+1. You can also run scans on sites with Single Page Architecture (e.g. website loads dynamic content, or page URL does not change)
 
 ## Tips before you begin
 1. Identify the URL that contains a link / button that trigger a login page
