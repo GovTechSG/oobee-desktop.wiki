@@ -19,12 +19,15 @@ Steps to run a post-login accessibility scan on digital service with SingPass lo
 - You may customise other options such as to include / exclude screenshots in the report, etc.
 - Click Scan button.
 
-![Animated Gif of Step 1 Choose Custom Flow](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/89301d4f-0094-4bbe-9d04-0cd304fb778c)
+![Animated Gif of Step 1 Choose Custom Flow](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/0720c58a-235b-46dc-91e5-3f3c62012c40)
+
 
 ### 2. Start Custom Flow Recording
 - Read the instructions on the screen.
 - You may include file attachments in the designated folder by clicking "in this folder" link.  
-- Click Start Recording buttoin.
+- Click Start Recording button.
+
+![Animated Gif of Step 2 Start Recording](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/58be02d0-0e6b-405d-99eb-4cd3e1cef8b8)
 
 ### 3. Record Custom Flow Steps
 - In a few moments a new browser will open automatically.
@@ -32,6 +35,7 @@ Steps to run a post-login accessibility scan on digital service with SingPass lo
 - Notice how the elements are highlighted in red as your hover over them.
 - You may use left-click, right-click and keyboard inputs to record your steps.
 - If you are using a SingPass authentication, scan your QR code or enter your username and password at the SingPass login page.
+
 
 ### 4. Close Browser When Done
 - Close the web browser when you are done all necessary steps in your flow.
