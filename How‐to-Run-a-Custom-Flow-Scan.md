@@ -38,6 +38,7 @@ We will be going through steps to run a post-login accessibility scan on digital
 ![Animated Gif for Step 3 Record Steps](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/816db5d5-73b6-4c40-94d8-cd8ac7b88718)
 
 ### 4. Close Browser When Done Recording
+- If your website has authentication, remember to Logout. SingPass login may fail the next time you try to login, if session is not expired properly.
 - Close the web browser when you are done all necessary steps in your flow.
 - In a few moments, the indicator in Purple HATS Desktop app will update to "Done" status.
 - A Start Replaying button will then appear and wait for you to replay the custom flow.
