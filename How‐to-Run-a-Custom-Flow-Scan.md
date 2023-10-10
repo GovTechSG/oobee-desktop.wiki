@@ -55,6 +55,13 @@ We will be going through steps to run a post-login accessibility scan on digital
 
 ![Animated Gif for Step 5 Click Replay And Complete Replay](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/2499d237-4354-4f5c-a157-b569969a1962)
 
+#### Troubleshooting Errors
+If you encounter the following error "Something went wrong! Please try again." screen, click Replay to try the replay step again.
+Some examples that trigger the error screen include:
+- The SingPass or other login was not completed successfully. Try to Replay step again.
+- Steps are not identical on record versus replay step. For example, a user can only sign up for the account once. You may wish to run the replay step with a different user account to ensure the same flow is replicable.
+
+![Screenshot of Custom Flow error screen Something went wrong! Please try again.](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/b2872b1b-4805-4537-8b82-7cfb989e972d)
 
 ### 6. Enter a Custom Flow Label
 - Enter a meaningful text to help you identify the flow you have recorded.
