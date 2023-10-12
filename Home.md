@@ -1,3 +1,7 @@
+Purple hats Desktop is a desktop frontend for [Purple HATS](https://github.com/GovTechSG/purple-hats) accessibility site scanner - a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.
+
+## Information about WCAG support
+1. [WCAG Success Criteria](https://github.com/GovTechSG/purple-hats/blob/master/DETAILS.md)
 
 ## How-to Guides
 1. [Installation Guide](https://github.com/GovTechSG/purple-hats-desktop/blob/main/INSTALLATION.md)
