@@ -22,11 +22,14 @@ We will be going through steps to run a post-login accessibility scan on a digit
 ![Animated Gif for Step 1 Choose Custom Flow](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/8bab9a31-fa0a-4bea-8e52-19ffe95a6379)
 
 ### 2. Start Custom Flow Recording
-- Read the instructions on the screen.
-- You may include file attachments in the designated folder by clicking "in this folder" link.  
-- Click Start Recording button.
+- Read the instructions on the screen and answer Yes/No accordingly.
+- You may include file attachments in the designated folder by clicking the folder path link.  
 
-![Animated Gif for Step 2 Start Recording](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/1b8241b4-4b73-47eb-912a-32160cb58181)
+![Screenshot of Purple HATS Custom Flow with folder link](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/0241ffb3-0432-465a-86ea-e258e7616b5b)
+
+- Click Next step, then Start Recording button.
+
+![Animated Gif for Step 2 Start Recording](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/e509d91e-85dc-4ed0-a6fe-d729ff3f7646)
 
 ### 3. Record Custom Flow Steps
 - In a few moments a new browser will open automatically.
