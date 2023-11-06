@@ -29,7 +29,8 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - When you are confident you have done all actions on the current screen, click "Scan this page" button.
 - The horizontal bar will disappear and Purple HATS will run the accessibility scan on the current page.  You may see the page scrolling up and down as screenshots are being captured.
 - Do not click on anything on the page until the horizontal bar with the "Scan this page" button re-appears.
-- You will also notice that Purple HATS scan progress screen will show a list of current pages scanned.  The count of Scanned pages will increase by one each time a page is scanned.
+- The count of "Pages scanned" on the horizontal bar will increment by 1 each time a page is scanned.
+- You will also notice that Purple HATS scan progress screen will show a list of current pages scanned.  
 
 ![Purple HATS scan progress screen](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/a9a53bc5-84f1-441b-8bd7-b57ae841fadc)
 
