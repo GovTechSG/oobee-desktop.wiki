@@ -12,6 +12,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Select "Advanced scan options" and choose "Custom flow" scan type.
 - You may customise other options such as to include / exclude screenshots in the report, etc.
 - Click Scan button.
+- Please note it may take a minute or so to load Custom Flow 2.0 the first time.  Subsequent runs will load faster.
 
 ![Purple HATS Desktop Choose Custom Flow 2 0](https://github.com/GovTechSG/purple-hats-desktop/assets/2021525/401e40e6-c479-4120-bbf6-4dcd76c3b531)
 
