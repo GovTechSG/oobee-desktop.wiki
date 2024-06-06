@@ -1,4 +1,4 @@
-_Please note Custom Flow (1.0) Scan feature will be deprecated soon.  Please see [Custom Flow 2.0](https://github.com/GovTechSG/purple-a11y-desktop/wiki/How%E2%80%90to-Run-a-Custom-Flow-2.0-Scan)._
+_Please note Custom Flow (1.0) Scan feature has been removed since 0.10.0.  Please see [Custom Flow 2.0](https://github.com/GovTechSG/purple-a11y-desktop/wiki/How%E2%80%90to-Run-a-Custom-Flow-2.0-Scan)._
 
 We will be going through steps to run a post-login accessibility scan on a digital service with Singpass login.
 
