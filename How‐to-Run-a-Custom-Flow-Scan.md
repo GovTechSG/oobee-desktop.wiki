@@ -14,8 +14,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Click Scan button.
 - Please note it may take a minute or so to load Custom Flow 2.0 the first time.  Subsequent runs will load faster.
 
-![Purple A11y Desktop Choose Custom Flow 2 0](https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/401e40e6-c479-4120-bbf6-4dcd76c3b531)
-
+<img width="1112" alt="Purple A11y Desktop Choose Custom Flow" src="https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/ee9d4634-a451-4da3-92dd-c2bbea0a6b40">
 
 ### 2. Navigate and Fill-in Forms on the Same Page
 - A new browser window will load with a horizontal bar at the top with "Scan this page" button.  
