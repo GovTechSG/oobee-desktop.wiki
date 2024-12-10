@@ -14,7 +14,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Click Scan button.
 - Please note it may take a minute or so to load Custom Flow 2.0 the first time.  Subsequent runs will load faster.
 
-<img width="1112" alt="Purple A11y Desktop Choose Custom Flow" src="https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/ee9d4634-a451-4da3-92dd-c2bbea0a6b40">
+<img width="1112" alt="Purple A11y Desktop Choose Custom Flow" src="https://github.com/GovTechSG/oobee-desktop/assets/2021525/ee9d4634-a451-4da3-92dd-c2bbea0a6b40">
 
 ### 2. Navigate and Fill-in Forms on the Same Page
 - A new browser window will load with a horizontal bar at the top with "Scan this page" button.  
@@ -22,7 +22,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Conduct all the actions you need on the current screen (e.g. fill-in forms).
 - Do not click on an action that will bring you to a different screen.
 
-![Scan this page button in new browser](https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/e4453f4e-5a9e-4a4b-98e9-0562af074f07)
+![Scan this page button in new browser](https://github.com/GovTechSG/oobee-desktop/assets/2021525/e4453f4e-5a9e-4a4b-98e9-0562af074f07)
 
 
 ### 3. Click Scan this page
@@ -32,7 +32,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - The count of "Pages scanned" on the horizontal bar will increment by 1 each time a page is scanned.
 - You will also notice that Purple A11y scan progress screen will show a list of current pages scanned.  
 
-![Purple A11y scan progress screen](https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/a9a53bc5-84f1-441b-8bd7-b57ae841fadc)
+![Purple A11y scan progress screen](https://github.com/GovTechSG/oobee-desktop/assets/2021525/a9a53bc5-84f1-441b-8bd7-b57ae841fadc)
 
 ### 4. Navigate to new pages
 - You may now proceed with actions that will load a new screen.
@@ -42,4 +42,4 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - When you are done or logged out of the digital service, close the browser.
 - Purple A11y screen show the Scan completed screen.
 
-![Purple A11y Scan completed](https://github.com/GovTechSG/purple-a11y-desktop/assets/2021525/8ff0f214-a772-4568-8bff-315bd477402c)
+![Purple A11y Scan completed](https://github.com/GovTechSG/oobee-desktop/assets/2021525/8ff0f214-a772-4568-8bff-315bd477402c)
