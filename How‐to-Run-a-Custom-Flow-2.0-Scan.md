@@ -1,1 +1,1 @@
-This page has moved to [Custom Flow Scan](https://github.com/GovTechSG/purple-a11y-desktop/wiki/How%E2%80%90to-Run-a-Custom-Flow-Scan).
+This page has moved to [Custom Flow Scan](https://github.com/GovTechSG/oobee-desktop/wiki/How%E2%80%90to-Run-a-Custom-Flow-Scan).
