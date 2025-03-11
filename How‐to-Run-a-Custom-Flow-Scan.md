@@ -14,7 +14,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Click Scan button.
 - Please note it may take a minute or so to load Custom Flow 2.0 the first time.  Subsequent runs will load faster.
 
-<img width="1112" alt="Oobee Desktop Choose Custom Flow" src="https://github.com/GovTechSG/oobee-desktop/assets/2021525/ee9d4634-a451-4da3-92dd-c2bbea0a6b40">
+<img width="871" alt="Oobee Desktop Choose Custom Flow" src="https://github.com/user-attachments/assets/4aff116a-2125-4d99-918b-f7addc057611" />
 
 ### 2. Navigate and Fill-in Forms on the Same Page
 - A new browser window will load with a horizontal bar at the top with "Scan this page" button.  
@@ -22,8 +22,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - Conduct all the actions you need on the current screen (e.g. fill-in forms).
 - Do not click on an action that will bring you to a different screen.
 
-![Scan this page button in new browser](https://github.com/GovTechSG/oobee-desktop/assets/2021525/e4453f4e-5a9e-4a4b-98e9-0562af074f07)
-
+<img width="1107" alt="Scan this page button in new browser" src="https://github.com/user-attachments/assets/07bd7c76-9d0f-459d-b4ab-1403712a7d50" />
 
 ### 3. Click Scan this page
 - When you are confident you have done all actions on the current screen, click "Scan this page" button.
@@ -32,7 +31,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 - The count of "Pages scanned" on the horizontal bar will increment by 1 each time a page is scanned.
 - You will also notice that Oobee scan progress screen will show a list of current pages scanned.  
 
-![Oobee scan progress screen](https://github.com/GovTechSG/oobee-desktop/assets/2021525/a9a53bc5-84f1-441b-8bd7-b57ae841fadc)
+<img width="818" alt="Oobee scan progress screen" src="https://github.com/user-attachments/assets/aeeee3b0-3694-481b-ab03-bfb3b2a02b5d" />
 
 ### 4. Navigate to new pages
 - You may now proceed with actions that will load a new screen.
@@ -40,6 +39,13 @@ We will be going through steps to run a post-login accessibility scan on a digit
 
 ### 5. Close the browser
 - When you are done or logged out of the digital service, close the browser.
+
+### 6. Enter a Custom Flow Label
+- You will now be prompted to enter a label.  This is a free text description for you to identify what you scanned in future.
+
+<img width="871" alt="Enter a Custom Flow Label" src="https://github.com/user-attachments/assets/fcc2cc29-eb92-4884-b851-a88e5f3b61fa" />
+
+### 7. Scan Completed
 - Oobee screen show the Scan completed screen.
 
-![Oobee Scan completed](https://github.com/GovTechSG/oobee-desktop/assets/2021525/8ff0f214-a772-4568-8bff-315bd477402c)
+<img width="871" alt="Oobee Scan Completed" src="https://github.com/user-attachments/assets/df589abf-cc6f-4d42-aa38-5e8708f19e73" />
