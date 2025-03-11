@@ -47,5 +47,6 @@ We will be going through steps to run a post-login accessibility scan on a digit
 
 ### 7. Scan Completed
 - Oobee screen show the Scan completed screen.
+- Click View report to view your scan results.
 
 <img width="871" alt="Oobee Scan Completed" src="https://github.com/user-attachments/assets/df589abf-cc6f-4d42-aa38-5e8708f19e73" />
