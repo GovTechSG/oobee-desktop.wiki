@@ -4,6 +4,7 @@ We will be going through steps to run a post-login accessibility scan on a digit
 1. It allow users to scan any page that is open in the Custom Flow session.
 2. Unlike the original Custom Flow, there is no record and replay step.
 3. You need to be running Oobee Desktop 0.10.0 or above.
+4. Please install Oobee by following the [Installation Guide](https://go.gov.sg/oobee).
 
 ## Steps to run
 
