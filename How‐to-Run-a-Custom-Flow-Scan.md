@@ -1,7 +1,7 @@
 We will be going through steps to run a post-login accessibility scan on a digital service with Singpass login.
 
 ## About Oobee Web Post-login scan
-From 2 April 2026, users can run post-login scans on Oobee Web. It allow users to scan any page that is Internet accessible.  Users can continue to run Custom Flow scans with Oobee Desktop (
+From 2 April 2026, users can run post-login scans on Oobee Web. It allow users to scan any page that is Internet accessible.  Users can continue to run Custom Flow scans with Oobee Desktop if the website is not reachable through the public Internet (e.g. local development environment).
 
 ### Steps to run
 1. Go to https://app.oobee.tech.gov.sg
