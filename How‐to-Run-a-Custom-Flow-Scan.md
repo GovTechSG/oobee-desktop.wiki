@@ -1,5 +1,21 @@
 We will be going through steps to run a post-login accessibility scan on a digital service with Singpass login.
 
+## About Oobee Web Post-login scan
+From 2 April 2026, users can run post-login scans on Oobee Web. It allow users to scan any page that is Internet accessible.
+
+## Steps to run
+1. Go to https://app.oobee.tech.gov.sg
+2. Login with an E-mail address or WOG AD (for Singapore Government users Only).
+3. Choose Post-login scan.
+4. Type the URL you wish to start scanning.
+5. Navigate and Fill-in Forms on the Same Page
+6. A new browser window will load with a vertical side bar at the side with "Scan this page" button.  
+7. You can toggle the show/hide button to hide the side bar.
+8. Conduct all the actions you need on the current screen (e.g. fill-in forms).
+9. Once you have completed your scan, press "Stop the scan".
+10. The Oobee report will be presented to you on the main page.
+
+
 ## About Custom Flow
 1. It allow users to scan any page that is open in the Custom Flow session.
 2. Unlike the original Custom Flow, there is no record and replay step.
